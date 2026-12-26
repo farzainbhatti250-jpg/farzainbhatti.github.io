@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Farzain Bhatti's personal portfolio — Computer Science student and aspiring web developer.">
+  <title>Farzain Bhatti | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Farzain Bhatti home"><span class="brand-mark">F</span><span>Farzain<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="navigation" id="navigation" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="nav-contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & OPPORTUNITIES</p>
+          <h1>Hi, I'm <span class="gradient-text">Farzain Bhatti.</span><br> I build for the <span class="outline-text">web.</span></h1>
+          <p class="hero-description">I'm a Computer Science student exploring web development and creating clean, useful digital experiences. This is my space to share what I'm learning and building.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="#contact">Get in touch</a>
+          </div>
+          <div class="hero-meta"><span>BASED IN PAKISTAN</span><span class="meta-line"></span><span>COMPUTER SCIENCE</span></div>
+        </div>
+        <div class="hero-visual" aria-label="Decorative portfolio graphic">
+          <div class="visual-glow"></div>
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="visual-card">
+            <div class="card-top"><span></span><span></span><span></span><small>PROFILE.exe</small></div>
+            <div class="code-lines">
+              <p><span class="code-purple">const</span> developer = {</p>
+              <p class="indent"><span class="code-blue">name</span>: <span class="code-green">'Farzain'</span>,</p>
+              <p class="indent"><span class="code-blue">focus</span>: <span class="code-green">'Web Dev'</span>,</p>
+              <p class="indent"><span class="code-blue">curious</span>: <span class="code-orange">true</span></p>
+              <p>};</p>
+              <p class="code-comment">// always learning_</p>
+            </div>
+            <div class="visual-footer"><span class="footer-chip">HTML</span><span class="footer-chip">CSS</span><span class="footer-chip">JS</span></div>
+          </div>
+          <div class="floating-badge badge-top">✳ <span>CREATIVE<br>THINKING</span></div>
+          <div class="floating-badge badge-bottom"><span class="badge-spark">✦</span><span>BUILDING<br>STEP BY STEP</span></div>
+        </div>
+        <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="section-heading"><p class="eyebrow">01 / ABOUT ME</p><h2>Curious mind.<br><span class="muted-heading">Growing developer.</span></h2></div>
+        <div class="about-content">
+          <p class="about-lead">I'm Farzain, a Computer Science student with an interest in building websites and understanding how technology works.</p>
+          <p class="body-copy">I'm currently developing my skills in front-end and back-end web technologies. I enjoy learning by doing, improving one project at a time, and turning ideas into practical digital experiences.</p>
+          <div class="about-facts"><div><strong>01</strong><span>Keep learning</span></div><div><strong>02</strong><span>Build projects</span></div><div><strong>03</strong><span>Grow consistently</span></div></div>
+        </div>
+      </section>
+
+      <section class="section skills-section" id="skills">
+        <div class="section-heading"><p class="eyebrow">02 / WHAT I'M LEARNING</p><h2>My tech <span class="gradient-text">toolkit.</span></h2><p class="section-intro">The technologies I'm studying and practising as I grow as a web developer.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card"><span class="skill-number">01</span><div class="skill-icon orange">5</div><h3>HTML</h3><p>Building the structure and content of web pages.</p><span class="skill-type">STRUCTURE</span></article>
+          <article class="skill-card"><span class="skill-number">02</span><div class="skill-icon blue">✳</div><h3>CSS</h3><p>Styling responsive layouts and visual experiences.</p><span class="skill-type">DESIGN</span></article>
+          <article class="skill-card"><span class="skill-number">03</span><div class="skill-icon yellow">JS</div><h3>JavaScript</h3><p>Adding interaction and dynamic behaviour to websites.</p><span class="skill-type">INTERACTIVITY</span></article>
+          <article class="skill-card"><span class="skill-number">04</span><div class="skill-icon violet">PHP</div><h3>PHP</h3><p>Learning server-side programming and web logic.</p><span class="skill-type">BACK END</span></article>
+          <article class="skill-card"><span class="skill-number">05</span><div class="skill-icon green">DB</div><h3>MySQL</h3><p>Learning how to store, organise and retrieve data.</p><span class="skill-type">DATABASE</span></article>
+        </div>
+      </section>
+
+      <section class="section projects-section" id="projects">
+        <div class="section-heading projects-heading"><div><p class="eyebrow">03 / SELECTED WORK</p><h2>Things I'm <span class="gradient-text">building.</span></h2></div><span class="coming-label"><span class="status-dot"></span> MORE PROJECTS COMING</span></div>
+        <div class="project-card">
+          <div class="project-preview">
+            <div class="preview-window"><div class="preview-bar"><i></i><i></i><i></i></div><div class="preview-content"><div class="preview-nav"></div><div class="preview-title"></div><div class="preview-line"></div><div class="preview-line short"></div><div class="preview-button"></div><div class="preview-boxes"><i></i><i></i><i></i></div></div></div>
+            <span class="preview-caption">PROJECT 001 / IN PROGRESS</span>
+          </div>
+          <div class="project-info"><p class="eyebrow">PERSONAL PROJECT</p><h3>Personal Portfolio</h3><p>A responsive portfolio website to introduce myself, share the technologies I'm learning, and showcase future projects.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><span class="project-status">YOU'RE VIEWING IT NOW <span>↗</span></span></div>
+        </div>
+        <p class="projects-note">I'm working on adding more projects as I continue learning. Check back soon.</p>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <p class="eyebrow">04 / LET'S CONNECT</p>
+        <h2>Have an idea?<br><span class="gradient-text">Let's talk.</span></h2>
+        <p class="contact-copy">I'm open to connecting with fellow learners, developers and people working on interesting ideas.</p>
+        <a class="button button-primary contact-button" href="mailto:your-email@example.com?subject=Hello%20Farzain">Send me an email <span aria-hidden="true">↗</span></a>
+        <p class="email-note">Replace the example email address in index.html with your real email before publishing.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">F</span><span>Farzain<span class="brand-dot">.</span></span></a><p>Designed & built by Farzain Bhatti</p><a href="#home" class="back-top">BACK TO TOP ↑</a><span class="copyright">© <span id="year"></span> FARZAIN BHATTI</span></footer>
+  </div>
+</body>
+</html>
