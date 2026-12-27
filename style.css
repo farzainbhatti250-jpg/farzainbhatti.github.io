@@ -5,26 +5,12 @@
 @media(max-width:700px){.site-shell{padding:0 22px}.site-header{height:72px}.menu-toggle{display:block}.navigation{display:none;position:absolute;top:71px;left:0;right:0;background:#0b1a30;border:1px solid var(--line);border-radius:0 0 10px 10px;padding:20px;flex-direction:column;align-items:stretch;gap:18px}.navigation.open{display:flex}.nav-contact{display:inline-block;width:max-content}.section{padding:78px 0}.hero{display:flex;flex-direction:column;align-items:flex-start;min-height:auto;padding-top:78px;padding-bottom:105px}.hero h1{font-size:clamp(43px,11vw,59px);letter-spacing:-2.8px}.hero-description{font-size:14px}.hero-meta{margin-top:42px}.hero-visual{width:100%;min-height:350px;margin-top:30px}.visual-card{max-width:340px}.orbit-one{width:330px;height:200px}.orbit-two{width:300px;height:260px}.badge-top{right:0;top:22px}.badge-bottom{left:0;bottom:22px}.scroll-cue{bottom:25px}.about-section{display:block}.about-content{margin-top:35px}.about-lead{font-size:20px}.about-facts{gap:22px}.section-heading h2{font-size:43px}.skills-grid{grid-template-columns:repeat(2,1fr);gap:10px;margin-top:32px}.skill-card{padding:16px;min-height:205px}.projects-heading{display:block}.coming-label{display:inline-block;margin-top:18px}.project-card{grid-template-columns:1fr;margin-top:30px}.project-preview{min-height:260px;padding:25px}.project-info{padding:30px 25px}.contact-section{padding-bottom:75px}.site-footer{padding:22px 0;flex-wrap:wrap}.site-footer p{order:3;width:100%;margin:0}.copyright{margin-left:auto}}
 @media(max-width:390px){.skills-grid{grid-template-columns:1fr}.skill-card{min-height:175px}.hero-actions .button{width:100%}.about-facts{gap:15px}.about-facts span{font-size:10px}}
 
-@media(max-width:700px) {
-    .about-section {
-        grid-template-columns: 1fr;
-        gap: 35px;
-    }
 
-    .about-profile {
-        align-items: center;
-        text-align: center;
-    }
-
-    .about-content {
-        width: 100%;
-    }
-}
 .about-section {
     border-top: 1px solid var(--line);
     display: grid;
     grid-template-columns: 0.8fr 1.2fr;
-    gap: 9%;
+    gap: 40px;
     align-items: center;
 }
 
@@ -37,8 +23,8 @@
 }
 
 .about-profile img {
-    width: 200px;
-    height: 200px;
+    width: 180px;
+    height: 180px;
     object-fit: cover;
     border-radius: 0;
 }
@@ -50,7 +36,7 @@
 }
 
 .profile-name {
-    font-size: 22px;
+    font-size: 20px;
     font-weight: 700;
     color: white;
 }
@@ -62,4 +48,11 @@
 
 .about-content {
     max-width: 650px;
+}
+
+@media(max-width:700px) {
+    .about-section {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
 }
