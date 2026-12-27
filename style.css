@@ -14,8 +14,8 @@
 }
 
 .about-profile img {
-    width: 150px;
-    height: 150px;
+    width: 180px;
+    height: 180px;
     object-fit: cover;
     border-radius: 50%;
 }
@@ -27,8 +27,8 @@
 }
 
 .profile-name {
-    font-size: 5px;
-    font-weight: 500;
+    font-size: 15px;
+    font-weight: 700;
     color: white;
 }
 
@@ -42,4 +42,12 @@
     border-radius: 0 !important;
     object-fit: cover !important;
     display: block;
+}
+.profile-name {
+    font-size: 18px !important;
+    font-weight: 700;
+}
+
+.profile-role {
+    font-size: 13px !important;
 }
