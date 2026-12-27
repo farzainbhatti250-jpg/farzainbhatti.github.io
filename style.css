@@ -4,11 +4,34 @@
 @media(max-width:950px){.site-shell{padding:0 5%}.hero{grid-template-columns:1fr  .8fr}.hero h1{font-size:54px}.skills-grid{grid-template-columns:repeat(3,1fr)}.skill-card{min-height:205px}.about-section{gap:5%}}
 @media(max-width:700px){.site-shell{padding:0 22px}.site-header{height:72px}.menu-toggle{display:block}.navigation{display:none;position:absolute;top:71px;left:0;right:0;background:#0b1a30;border:1px solid var(--line);border-radius:0 0 10px 10px;padding:20px;flex-direction:column;align-items:stretch;gap:18px}.navigation.open{display:flex}.nav-contact{display:inline-block;width:max-content}.section{padding:78px 0}.hero{display:flex;flex-direction:column;align-items:flex-start;min-height:auto;padding-top:78px;padding-bottom:105px}.hero h1{font-size:clamp(43px,11vw,59px);letter-spacing:-2.8px}.hero-description{font-size:14px}.hero-meta{margin-top:42px}.hero-visual{width:100%;min-height:350px;margin-top:30px}.visual-card{max-width:340px}.orbit-one{width:330px;height:200px}.orbit-two{width:300px;height:260px}.badge-top{right:0;top:22px}.badge-bottom{left:0;bottom:22px}.scroll-cue{bottom:25px}.about-section{display:block}.about-content{margin-top:35px}.about-lead{font-size:20px}.about-facts{gap:22px}.section-heading h2{font-size:43px}.skills-grid{grid-template-columns:repeat(2,1fr);gap:10px;margin-top:32px}.skill-card{padding:16px;min-height:205px}.projects-heading{display:block}.coming-label{display:inline-block;margin-top:18px}.project-card{grid-template-columns:1fr;margin-top:30px}.project-preview{min-height:260px;padding:25px}.project-info{padding:30px 25px}.contact-section{padding-bottom:75px}.site-footer{padding:22px 0;flex-wrap:wrap}.site-footer p{order:3;width:100%;margin:0}.copyright{margin-left:auto}}
 @media(max-width:390px){.skills-grid{grid-template-columns:1fr}.skill-card{min-height:175px}.hero-actions .button{width:100%}.about-facts{gap:15px}.about-facts span{font-size:10px}}
+
+.about-profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
 .about-profile img {
-    width: 100px;
-    height: 100px;
+    width: 80px;
+    height: 80px;
     object-fit: cover;
     border-radius: 50%;
-    display: block;
-    margin-bottom: 12px;
+    flex-shrink: 0;
+}
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.profile-name {
+    font-size: 16px;
+    font-weight: 700;
+    color: white;
+}
+
+.profile-role {
+    font-size: 12px;
+    color: #9aa9c2;
 }
