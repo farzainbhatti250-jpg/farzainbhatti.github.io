@@ -43,6 +43,7 @@
 
 .profile-role {
     font-size: 14px;
+    font-align: left-side;
     color: var(--muted);
 }
 
