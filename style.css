@@ -190,7 +190,7 @@
 @media (max-width: 700px) {
     #about .about-left img {
         width: 150px !important;
-        height: 150px !important;
+        height: 200px !important;
         max-width: 150px !important;
     }
 }
