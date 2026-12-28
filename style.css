@@ -49,16 +49,18 @@
     color: #91A7C6;
 }
 
-.about-left .about-facts {
+#about .about-left .about-facts {
     display: flex;
-    gap: 24px;
-    margin-top: 45px;
+    flex-direction: row;
+    gap: 30px;
+    flex-wrap: nowrap;
 }
 
-.about-left .about-facts div {
+#about .about-left .about-facts > div {
     display: flex;
     flex-direction: column;
-    gap: 6px;
+    align-items: flex-start;
+    gap: 5px;
 }
 
 .about-left .about-facts strong {
