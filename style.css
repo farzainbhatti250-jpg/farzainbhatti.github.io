@@ -6,54 +6,130 @@
 @media(max-width:390px){.skills-grid{grid-template-columns:1fr}.skill-card{min-height:175px}.hero-actions .button{width:100%}.about-facts{gap:15px}.about-facts span{font-size:10px}}
 
 
-.about-section {
-    border-top: 1px solid var(--line);
+/* ABOUT SECTION NEW LAYOUT */
+
+.about-layout {
     display: grid;
     grid-template-columns: 0.8fr 1.2fr;
-    gap: 40px;
-    align-items: center;
+    gap: 35px;
+    align-items: start;
 }
 
-.about-profile {
+.about-left {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    text-align: center;
-    gap: 12px;
+    align-items: flex-start;
 }
 
-.about-profile img {
+.about-left .eyebrow {
+    margin-bottom: 25px;
+}
+
+.about-left img {
     width: 180px;
-    height: 180px;
+    height: 220px;
     object-fit: cover;
-    border-radius: 0;
+    border-radius: 4px;
+    margin-bottom: 18px;
 }
 
 .profile-info {
     display: flex;
     flex-direction: column;
-    gap: 5px;
+    gap: 6px;
 }
 
 .profile-name {
-    font-size: 20px;
+    font-size: 25px;
     font-weight: 700;
-    color: white;
 }
 
 .profile-role {
-    font-size: 14px;
-    font-align: left-side;
-    color: var(--muted);
+    font-size: 17px;
+    color: #91A7C6;
 }
 
-.about-content {
-    max-width: 650px;
+.about-left .about-facts {
+    display: flex;
+    gap: 24px;
+    margin-top: 45px;
 }
 
-@media(max-width:700px) {
-    .about-section {
-        grid-template-columns: 1fr;
-        gap: 35px;
+.about-left .about-facts div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.about-left .about-facts strong {
+    color: #55E5F2;
+    font-size: 27px;
+}
+
+.about-left .about-facts span {
+    font-size: 12px;
+    color: #91A7C6;
+}
+
+.about-right {
+    padding-top: 45px;
+}
+
+.about-right h2 {
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.12;
+    margin-bottom: 30px;
+}
+
+.about-right .about-lead {
+    font-size: 19px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.about-right .body-copy {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #91A7C6;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+    .about-layout {
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+    }
+
+    .about-left img {
+        width: 100%;
+        max-width: 160px;
+        height: 190px;
+    }
+
+    .about-right {
+        padding-top: 35px;
+    }
+
+    .about-left .about-facts {
+        gap: 12px;
+        margin-top: 30px;
+    }
+
+    .about-left .about-facts strong {
+        font-size: 21px;
+    }
+
+    .about-left .about-facts span {
+        font-size: 10px;
+    }
+
+    .about-right .about-lead {
+        font-size: 15px;
+    }
+
+    .about-right .body-copy {
+        font-size: 14px;
     }
 }
+
