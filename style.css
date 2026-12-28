@@ -197,7 +197,7 @@
 
 /* About Me Profile Photo */
 #about .about-left img {
-    width: 220px !important;
+    width: 260px !important;
     height: 320px !important;
     max-width: 220px !important;
     object-fit: cover;
