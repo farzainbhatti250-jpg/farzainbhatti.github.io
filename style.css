@@ -26,8 +26,8 @@
 }
 
 .about-left img {
-    width: 150px;
-    height: 150px;
+    width: 180px;
+    height: 180px;
     object-fit: cover;
     border-radius: 4px;
     margin-bottom: 18px;
@@ -102,7 +102,7 @@
     }
 
     .about-left img {
-        width: 80%;
+        width: 100%;
         max-width: 160px;
         height: 150px;
     }
