@@ -133,3 +133,25 @@
     }
 }
 
+/* ABOUT PROFILE IMAGE - SQUARE WITH ROUNDED CORNERS */
+
+#about .about-left img {
+    width: 180px !important;
+    height: 180px !important;
+    max-width: 180px !important;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 16px;
+    display: block;
+    flex-shrink: 0;
+    margin-bottom: 18px;
+}
+
+@media (max-width: 700px) {
+    #about .about-left img {
+        width: 150px !important;
+        height: 150px !important;
+        max-width: 150px !important;
+    }
+}
+
